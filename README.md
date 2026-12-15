@@ -179,3 +179,8 @@ authoritative game rules on the server. Fresh Studio testing of this update is
 pending; there is no 10% total-overhead or whole-game FPS guarantee.
 
 [Test instructions](tests/README.md) · [MIT license](LICENSE)
+
+## See also
+
+Other Luau/Lua protectors: [Lua Virtualizer](https://www.pelock.com/products/lua-virtualizer) (commercial; VM/FSM/weave, GUI/CLI/API).
+
